@@ -81,7 +81,7 @@ jobs:
               api_key_path:"$RUNNER_TEMP/asc_api_key.json" \
               app_identifier:"$BUNDLE_ID_PREFIX.$SUFFIX" \
               provisioning_name:"NOOP CI AppStore $SUFFIX" \
-              ignore_profiles_with_different_name:true \
+              ignore_profiles_with_different_name:true force:true \
               output_path:"$RUNNER_TEMP/profiles" \
               filename:"$SUFFIX.mobileprovision"
           done
